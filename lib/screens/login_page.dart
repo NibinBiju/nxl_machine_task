@@ -78,8 +78,9 @@ class _LoginPageState extends State<LoginPage> {
                                 emailController: _emailController,
                                 passwordController: _passwordController,
                                 onTap: () async {
-                                  if (!_formKey.currentState!.validate())
+                                  if (!_formKey.currentState!.validate()) {
                                     return;
+                                  }
 
                                   await auth.login(
                                     _emailController.text.trim(),
