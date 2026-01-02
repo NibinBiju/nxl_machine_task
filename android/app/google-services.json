@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "973910653656",
+    "project_id": "nxl-machine-task",
+    "storage_bucket": "nxl-machine-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973910653656:android:e59fafdd4d4390af4f75ad",
+        "android_client_info": {
+          "package_name": "com.example.nxl_machine_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVQn6xrj8Ha_YBfjtDEe8t7IwcHQxVUz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
